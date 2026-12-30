@@ -1,0 +1,12 @@
+# NetPractice training interface (provided by 42)
+/net_practice/
+/net_practice*.tgz
+
+# Subject
+/*.pdf
+
+# Editor and system files
+.vscode/
+.idea/
+*.swp
+.DS_Store
